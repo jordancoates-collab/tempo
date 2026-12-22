@@ -1,0 +1,17 @@
+{
+  "name": "SIDELINE Coach Companion",
+  "short_name": "SIDELINE",
+  "start_url": "/tempo/",
+  "scope": "/tempo/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0B1938",
+  "theme_color": "#0B1938",
+  "icons": [
+    {
+      "src": "/tempo/apple-touch-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
